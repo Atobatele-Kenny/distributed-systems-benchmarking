@@ -31,4 +31,6 @@ I would not expect speedup to remain proportional to worker count indefinitely. 
 
 The [methodology](docs/methodology.md) explains the timing boundaries and the limitations of the closed-loop workload. The [analysis notes](docs/analysis.md) describe how to interpret throughput and latency together.
 
+The [observed results](docs/results.md) show how CPU and waiting workloads diverge as worker count increases, and why throughput and tail latency should be considered together.
+
 This is a local concurrency and IPC experiment, not a cloud provider benchmark. It does not model network partitions, distributed consensus, replication or cross-host latency. Those require a different experimental setup.
