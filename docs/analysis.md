@@ -6,4 +6,4 @@ Amdahl's law provides a useful conceptual reference: for a fixed serial fraction
 
 Compare throughput against p95 and p99 latency rather than selecting the highest throughput in isolation. With a fixed outstanding window, higher throughput often reduces queue residence, but contention may increase execution time. Compare mean worker service time with client latency to investigate the distinction, without treating their difference as an exact queueing measurement.
 
-With 120 requests per trial, p99 is determined by very few observations. Increase the sample size for tail analysis. Three repeats provide a basic robustness check, not a confidence interval. No numerical performance claims are made before executing the benchmark on a specified machine.
+With 120 requests per trial, p99 is determined by very few observations. Increase the sample size for tail analysis. Three repeats provide a basic robustness check, not a confidence interval. The [observed results](results.md) record one execution on a specified machine; they should not be generalised to other environments.
